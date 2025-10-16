@@ -1,0 +1,23 @@
+body {
+    background: linear-gradient(135deg, #000000, #2a5298);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    color: rgb(5, 220, 248);
+}
+
+.clock-container {
+    text-align: center;
+    background: rgb(0, 0, 0);
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
+}
+
+#clock {
+    font-size: 60px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+}
